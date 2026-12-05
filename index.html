@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Brand Kit</title>
+<meta name="description" content="Official logos, colors and typefaces for Skyline Church NJ. Download brand assets.">
+<meta name="theme-color" content="#28AAE2">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Skyline Brand Kit">
+<meta property="og:description" content="Official logos, colors and typefaces for Skyline Church NJ.">
+<meta property="og:image" content="assets/icon-512.png">
+<style>
+@font-face{font-family:"Instrument Sans";src:url("assets/fonts/InstrumentSans.ttf") format("truetype");font-weight:400 700;font-stretch:75% 100%;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("assets/fonts/InstrumentSans-Italic.ttf") format("truetype");font-weight:400 700;font-stretch:75% 100%;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("assets/fonts/InstrumentSerif-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("assets/fonts/InstrumentSerif-Italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+
+:root{
+  --blue:#28AAE2; --teal:#2EAFAB; --green:#3AB54A;
+  --grad:linear-gradient(180deg,#28AAE2 0%,#2EAFAB 50%,#3AB54A 100%);
+  --bg:#FAFBFA; --surface:#fff; --ink:#0d1614; --muted:#5b6866; --line:#e3e9e7;
+  --dark:#0f1413; --radius:18px;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Instrument Serif",Georgia,serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0b0f0e;--surface:#131918;--ink:#eef3f1;--muted:#93a29f;--line:#243030}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.4) blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.01em}
+.nav .brand img{width:30px;height:30px}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--muted);transition:.15s}
+.nav ul a:hover{background:var(--line);color:var(--ink)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:88px 0 96px;background:var(--grad);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 10%,rgba(255,255,255,.28),transparent 60%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.kicker{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;opacity:.9}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,8vw,104px);line-height:.95;margin:14px 0 20px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic}
+.hero p{max-width:34ch;font-size:19px;margin:0 0 30px;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:#fff;color:#0d1614;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.hero-mark{justify-self:center;width:min(340px,70%);filter:drop-shadow(0 24px 40px rgba(0,0,0,.25))}
+
+/* sections */
+section{padding:84px 0}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--teal)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,56px);line-height:1.02;margin:6px 0 0;letter-spacing:-.015em}
+.lede{color:var(--muted);max-width:52ch;margin:10px 0 0}
+.divider{border:0;height:1px;background:var(--line);margin:0}
+
+/* the mark */
+.mark-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.mark-fig{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:48px;display:grid;place-items:center}
+.mark-fig img{width:min(300px,100%)}
+.mark-copy p{font-size:20px;color:var(--ink);margin:0 0 18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.fact{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--surface)}
+.fact b{display:block;font-size:13px;color:var(--muted);font-weight:500;margin-bottom:2px}
+
+/* logo cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card:last-child:nth-child(odd){grid-column:1 / -1}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.stage{height:230px;display:grid;place-items:center;padding:30px}
+.stage.light{background:#fff;border-bottom:1px solid var(--line)}
+.stage.dark{background:#111}
+.stage img{max-height:100%;width:auto}
+.stage.wide img{width:min(76%,380px)}
+.stage.sq img{height:150px;width:150px}
+.meta{padding:18px 20px 20px;display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap;flex:1}
+.meta h3{margin:0;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.meta h3 em{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.12em;color:var(--teal)}
+.meta p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.dls{display:flex;gap:8px}
+.dl{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:14px;transition:.15s;background:var(--bg)}
+.dl span{font-weight:500;color:var(--muted);font-size:12.5px}
+.dl:hover{border-color:var(--teal);background:var(--teal);color:#fff}
+.dl:hover span{color:#e8fffe}
+.note{margin-top:22px;padding:16px 20px;border-radius:14px;background:color-mix(in srgb,var(--blue) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--blue) 30%,var(--line));font-size:15.5px}
+
+/* colors */
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.sw{appearance:none;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:0;overflow:hidden;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:transform .15s,box-shadow .15s;position:relative}
+.sw:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(0,0,0,.1)}
+.sw:focus-visible,.dl:focus-visible,.btn:focus-visible,.nav a:focus-visible,.gradcopy:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.chip{height:150px}
+.sw .txt{padding:14px 16px 16px}
+.sw b{display:block;font-size:17px}
+.sw code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--muted)}
+.sw small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.sw .copied{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.78);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;opacity:0;transform:translateY(-4px);transition:.2s;pointer-events:none}
+.sw.done .copied{opacity:1;transform:none}
+.gradbar{margin-top:20px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);display:grid;grid-template-columns:200px 1fr}
+.gradbar .g{background:var(--grad);min-height:120px}
+.gradbar .gt{padding:18px 22px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.gradbar pre{margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;white-space:pre-wrap;word-break:break-word;color:var(--muted)}
+.gradcopy{align-self:flex-start;appearance:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 14px;border-radius:10px;font:600 14px var(--sans);cursor:pointer;transition:.15s}
+.gradcopy:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+/* type */
+.type-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.type{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:34px 32px;display:flex;flex-direction:column}
+.type .role{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.type .aa{font-size:128px;line-height:1;margin:14px 0 6px;letter-spacing:-.03em}
+.type.sans .aa{font-family:var(--sans);font-weight:600}
+.type.serif .aa{font-family:var(--serif)}
+.type h3{margin:0;font-size:24px}
+.type.serif h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.type .use{color:var(--muted);margin:6px 0 18px}
+.type .alpha{font-size:20px;line-height:1.4;margin:0 0 20px;word-break:break-all;color:var(--ink)}
+.type.sans .alpha{font-family:var(--sans)}
+.type.serif .alpha{font-family:var(--serif);font-size:24px}
+.weights{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.weights span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
+.type .dl{align-self:flex-start;margin-top:auto}
+.specimen{margin-top:20px;background:#0f1413;color:#fff;border-radius:var(--radius);padding:44px 40px;position:relative;overflow:hidden}
+.specimen::before{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:var(--grad);opacity:.9}
+.specimen .s1{font-family:var(--serif);font-size:clamp(34px,5vw,58px);line-height:1.05;margin:0 0 12px;position:relative;max-width:16ch}
+.specimen .s1 em{font-style:italic;color:#7fd7f5}
+.specimen .s2{font-family:var(--sans);font-size:17px;max-width:48ch;color:#c7d3d0;margin:0;position:relative}
+.code{margin-top:20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.code h4{margin:0 0 8px;font-size:15px}
+.code pre{margin:0;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;color:var(--muted)}
+
+/* guidelines */
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dd .col{border-radius:var(--radius);padding:30px 32px;background:var(--surface);border:1px solid var(--line)}
+.dd h3{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:34px;display:flex;align-items:center;gap:12px}
+.dd .do h3::before,.dd .dont h3::before{content:"";width:12px;height:12px;border-radius:50%}
+.dd .do h3::before{background:var(--green)}
+.dd .dont h3::before{background:#e5484d}
+.dd ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.dd li{padding-left:28px;position:relative}
+.dd li::before{position:absolute;left:0;top:1px;font-weight:700}
+.dd .do li::before{content:"\2713";color:var(--green)}
+.dd .dont li::before{content:"\2715";color:#e5484d}
+
+/* footer */
+footer{background:#0f1413;color:#cdd8d5;padding:56px 0 44px;margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer img{height:44px;width:auto}
+footer p{margin:0;font-size:14px;color:#8fa09c;max-width:60ch}
+footer a{color:#9ad9f1}
+
+@media (max-width:900px){
+  .hero .wrap,.mark-grid,.type-grid,.dd{grid-template-columns:1fr}
+  .hero-mark{order:-1;width:150px;justify-self:start}
+  .swatches{grid-template-columns:repeat(2,1fr)}
+  .swatches .sw:last-child{grid-column:1 / -1}
+  .cards{grid-template-columns:1fr}
+  .gradbar{grid-template-columns:1fr}.gradbar .g{min-height:70px}
+  .nav ul{display:none}
+  .facts{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .hero{padding:56px 0 64px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/favicon-32.png" alt="" width="30" height="30"> Skyline Brand Kit</a>
+    <nav aria-label="Sections"><ul>
+      <li><a href="#logos">Logos</a></li>
+      <li><a href="#color">Color</a></li>
+      <li><a href="#type">Typography</a></li>
+      <li><a href="#usage">Usage</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Skyline Church NJ</div>
+      <h1>Brand <em>kit</em></h1>
+      <p>Official logos, colors and typefaces. Grab what you need and keep the Skyline look consistent everywhere.</p>
+      <div class="btns">
+        <a class="btn solid" href="#logos">Download logos</a>
+        <a class="btn ghost" href="#color">See colors</a>
+      </div>
+    </div>
+    <img class="hero-mark" src="assets/preview/Logomark_White.png" alt="Skyline logomark">
+  </div>
+</div>
+
+<section id="mark">
+  <div class="wrap mark-grid">
+    <div class="mark-fig"><img src="assets/preview/Logomark_Blue-Green.png" alt="The Skyline logomark"></div>
+    <div class="mark-copy">
+      <div class="eyebrow">The mark</div>
+      <h2>A city, a road, and a sky.</h2>
+      <p style="margin-top:18px">The logomark is a circle of horizontal bands, fading from sky blue at the top to green at the bottom. A city skyline sits in the middle, and a winding road cuts through it in the shape of an <b>S</b>.</p>
+      <div class="facts">
+        <div class="fact"><b>Primary lockup</b>Logomark + wordmark</div>
+        <div class="fact"><b>Small spaces</b>Logomark alone</div>
+        <div class="fact"><b>Print quality</b>Up to 11,729 px wide</div>
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+
+<section id="logos">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Logos</div><h2>Lockups &amp; variants</h2>
+      <p class="lede">Use the full logo wherever there is room, and the logomark alone where space is tight.</p></div>
+    </div>
+    <div class="cards">
+<article class="card">
+  <div class="stage light wide"><img src="assets/preview/Logo_Blue-Green_Black.png" alt="Skyline Logo - Full color" loading="lazy"></div>
+  <div class="meta"><div><h3>Logo <em>Full color</em></h3><p>Primary. Use on white or light backgrounds.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logo_Blue-Green_Black.png" download>PNG <span>344 KB</span></a><a class="dl" href="Skyline_Identity_Logo_Blue-Green_Black.jpg" download>JPG <span>1.0 MB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage dark wide"><img src="assets/preview/Logo_Blue-Green_White.png" alt="Skyline Logo - Full color, white wordmark" loading="lazy"></div>
+  <div class="meta"><div><h3>Logo <em>Full color, white wordmark</em></h3><p>For dark backgrounds and video.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logo_Blue-Green_White.png" download>PNG <span>329 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage light wide"><img src="assets/preview/Logo_Black.png" alt="Skyline Logo - All black" loading="lazy"></div>
+  <div class="meta"><div><h3>Logo <em>All black</em></h3><p>One-color print and stamps.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logo_Black.png" download>PNG <span>333 KB</span></a><a class="dl" href="Skyline_Identity_Logo_Black.jpg" download>JPG <span>907 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage dark wide"><img src="assets/preview/Logo_White.png" alt="Skyline Logo - All white" loading="lazy"></div>
+  <div class="meta"><div><h3>Logo <em>All white</em></h3><p>On dark or photo backgrounds.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logo_White.png" download>PNG <span>313 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage light sq"><img src="assets/preview/Logomark_Blue-Green.png" alt="Skyline Logomark - Full color" loading="lazy"></div>
+  <div class="meta"><div><h3>Logomark <em>Full color</em></h3><p>Avatars, favicons, app icons.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logomark_Blue-Green.png" download>PNG <span>105 KB</span></a><a class="dl" href="Skyline_Identity_Logomark_Blue-Green.jpg" download>JPG <span>430 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage light sq"><img src="assets/preview/Logomark_Black.png" alt="Skyline Logomark - Black" loading="lazy"></div>
+  <div class="meta"><div><h3>Logomark <em>Black</em></h3><p>Stickers, one-color print.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logomark_Black.png" download>PNG <span>101 KB</span></a><a class="dl" href="Skyline_Identity_Logomark_Black.jpg" download>JPG <span>299 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage dark sq"><img src="assets/preview/Logomark_White.png" alt="Skyline Logomark - White" loading="lazy"></div>
+  <div class="meta"><div><h3>Logomark <em>White</em></h3><p>On dark or photo backgrounds.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Logomark_White.png" download>PNG <span>96 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage light wide"><img src="assets/preview/Wordmark_Black.png" alt="Skyline Wordmark - Black" loading="lazy"></div>
+  <div class="meta"><div><h3>Wordmark <em>Black</em></h3><p>Co-branding, tight horizontal spaces.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Wordmark_Black.png" download>PNG <span>254 KB</span></a><a class="dl" href="Skyline_Identity_Wordmark_Black.jpg" download>JPG <span>683 KB</span></a></div></div>
+</article>
+<article class="card">
+  <div class="stage dark wide"><img src="assets/preview/Wordmark_White.png" alt="Skyline Wordmark - White" loading="lazy"></div>
+  <div class="meta"><div><h3>Wordmark <em>White</em></h3><p>Co-branding on dark backgrounds.</p></div>
+  <div class="dls"><a class="dl" href="Skyline_Identity_Wordmark_White.png" download>PNG <span>240 KB</span></a></div></div>
+</article>
+    </div>
+    <div class="note"><b>Which format?</b> PNG files are transparent, so use them over colors, photos and video. JPGs have a solid white background and are best for quick pasting into documents. Downloads are the full-resolution originals.</div>
+  </div>
+</section>
+<hr class="divider">
+
+<section id="color">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Color</div><h2>Straight from the sky</h2>
+      <p class="lede">The palette comes from the logomark gradient. Click any swatch to copy its hex code. Values were sampled from the artwork, so check them against the master files before sending anything to a print vendor.</p></div>
+    </div>
+    <div class="swatches">
+      <button class="sw" data-copy="#28AAE2" aria-label="Copy Sky Blue #28AAE2"><span class="copied">Copied</span><div class="chip" style="background:#28AAE2"></div><div class="txt"><b>Sky Blue</b><code>#28AAE2</code><small>Top of the logomark</small></div></button>
+      <button class="sw" data-copy="#2EAFAB" aria-label="Copy Teal #2EAFAB"><span class="copied">Copied</span><div class="chip" style="background:#2EAFAB"></div><div class="txt"><b>Teal</b><code>#2EAFAB</code><small>Middle of the logomark</small></div></button>
+      <button class="sw" data-copy="#3AB54A" aria-label="Copy Green #3AB54A"><span class="copied">Copied</span><div class="chip" style="background:#3AB54A"></div><div class="txt"><b>Green</b><code>#3AB54A</code><small>Bottom of the logomark</small></div></button>
+      <button class="sw" data-copy="#000000" aria-label="Copy Black #000000"><span class="copied">Copied</span><div class="chip" style="background:#000"></div><div class="txt"><b>Black</b><code>#000000</code><small>Wordmark on light</small></div></button>
+      <button class="sw" data-copy="#FFFFFF" aria-label="Copy White #FFFFFF"><span class="copied">Copied</span><div class="chip" style="background:#fff;border-bottom:1px solid var(--line)"></div><div class="txt"><b>White</b><code>#FFFFFF</code><small>Wordmark on dark</small></div></button>
+    </div>
+    <div class="gradbar">
+      <div class="g"></div>
+      <div class="gt">
+        <div><b>Brand gradient</b> <span style="color:var(--muted)">top to bottom</span></div>
+        <pre id="gradcss">background: linear-gradient(180deg, #28AAE2 0%, #2EAFAB 50%, #3AB54A 100%);</pre>
+        <button class="gradcopy" data-copy-el="gradcss">Copy CSS</button>
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+
+<section id="type">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Typography</div><h2>Two families, one voice</h2>
+      <p class="lede">Both are open-source Instrument typefaces under the SIL Open Font License, free for any use.</p></div>
+    </div>
+    <div class="type-grid">
+      <div class="type sans">
+        <span class="role">Sans-serif</span>
+        <div class="aa">Aa</div>
+        <h3>Instrument Sans</h3>
+        <p class="use">Headlines, UI and body text.</p>
+        <p class="alpha">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p>
+        <div class="weights"><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><span style="font-weight:600">SemiBold</span><span style="font-weight:700">Bold</span></div>
+        <a class="dl" href="Instrument_Sans.zip" download>Download font <span>2.0 MB ZIP</span></a>
+      </div>
+      <div class="type serif">
+        <span class="role">Serif</span>
+        <div class="aa">Aa</div>
+        <h3>Instrument Serif</h3>
+        <p class="use">Accents, pull quotes and editorial moments.</p>
+        <p class="alpha">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p>
+        <div class="weights"><span>Regular</span><span style="font-style:italic">Italic</span></div>
+        <a class="dl" href="Instrument_Serif.zip" download>Download font <span>73 KB ZIP</span></a>
+      </div>
+    </div>
+    <div class="specimen">
+      <p class="s1">Welcome <em>home</em> to Skyline.</p>
+      <p class="s2">Headlines can lead in Instrument Serif, with Instrument Sans carrying the details so everything stays easy to read.</p>
+    </div>
+    <div class="code">
+      <h4>On the web</h4>
+      <pre>@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap");
+
+body    { font-family: "Instrument Sans", system-ui, sans-serif; }
+.accent { font-family: "Instrument Serif", Georgia, serif; }</pre>
+    </div>
+    <div class="note"><b>Installing:</b> unzip the package, install the <code>.ttf</code> files (double-click and choose Install, or drag into Font Book or the Windows Fonts folder), then restart any open design or office apps.</div>
+  </div>
+</section>
+<hr class="divider">
+
+<section id="usage">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Usage</div><h2>Using the logo well</h2></div>
+    </div>
+    <div class="dd">
+      <div class="col do"><h3>Do</h3><ul>
+        <li>Use the full-color logo on white or very light backgrounds.</li>
+        <li>Use the white logo on dark backgrounds, or the full-color logo with the white wordmark.</li>
+        <li>Use the black or white one-color versions when color printing isn't available.</li>
+        <li>Leave clear space around the logo of at least the width of the "S" in the wordmark.</li>
+        <li>Use the logomark alone when the logo would be too small to read.</li>
+      </ul></div>
+      <div class="col dont"><h3>Don't</h3><ul>
+        <li>Stretch, squash, rotate or skew the logo.</li>
+        <li>Recolor the logo or change the gradient.</li>
+        <li>Add shadows, outlines or effects.</li>
+        <li>Place the full-color logo on a busy photo or a background that clashes with the gradient.</li>
+        <li>Rebuild the wordmark in another typeface.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/preview/Logo_White.png" alt="Skyline Church NJ">
+    <p>Questions about the brand, or need a file that isn't here? Reach out to the Skyline Church NJ team.<br>&copy; Skyline Church NJ. Logos and identity assets are for approved use only. Instrument Sans and Instrument Serif are licensed under the <a href="https://openfontlicense.org">SIL Open Font License</a>.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  function copy(text,done){
+    function ok(){done&&done()}
+    try{
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(ok,fallback);return}
+    }catch(e){}
+    fallback();
+    function fallback(){
+      try{var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);ok()}catch(e){}
+    }
+  }
+  document.querySelectorAll('.sw').forEach(function(b){
+    b.addEventListener('click',function(){
+      copy(b.getAttribute('data-copy'),function(){b.classList.add('done');setTimeout(function(){b.classList.remove('done')},1400)});
+    });
+  });
+  var g=document.querySelector('.gradcopy');
+  if(g)g.addEventListener('click',function(){
+    copy(document.getElementById('gradcss').textContent,function(){var o=g.textContent;g.textContent='Copied';setTimeout(function(){g.textContent=o},1400)});
+  });
+})();
+</script>
+</body>
+</html>
