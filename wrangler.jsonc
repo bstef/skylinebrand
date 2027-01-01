@@ -1,0 +1,15 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "skylinebrand",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    "enabled": true
+  },
+  // The site is static: the repository root is published as is,
+  // except for the files listed in .assetsignore.
+  "assets": {
+    "directory": "."
+  },
+  // Required by `wrangler preview`, which builds pull request previews.
+  "previews": {}
+}
